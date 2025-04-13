@@ -149,6 +149,33 @@ git checkout -b feature/jiseob/#1
 
 ## 2. 실제 협업 과정 설명
 
+### 2.0 협업 전 필수 설정
+
+작업 전에, 본인 프로젝트에서 팀 깃허브를 원격 저장소로 설정해야합니다!
+
+다음 명령어를 본인 프로젝트 폴더에서 git bash를 연 뒤, 실행시켜 주세요.
+
+```
+# 깃 저장소 생성
+git init
+
+# 깃에서 사용자를 식별할 수 있게 세팅
+git config --global user.name [본인 깃허브 username]
+
+git config --global user.email [본인 깃허브 email]
+
+# 잘 설정됐는지 확인
+git config user.name
+
+git config user.email
+
+# 깃의 원격 저장소를 우리 팀 레포로 설정
+git remote add origin https://github.com/pknu-wap/Trace_Backend.git
+
+# 팀 레포 링크가 나오면 잘 설정된 것.
+git remote -v
+```
+
 ### 2.1 Git Flow
 
 기본적으로 Git Flow 전략을 이용합니다. 작업 시작 시 선행되어야 할 작업은 다음과 같습니다.

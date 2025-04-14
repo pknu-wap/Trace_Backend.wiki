@@ -328,7 +328,7 @@ branch source는 develop
 - **[FEATURE]**: 새로운 기능 구현
 - **[FIX]**: 버그, 오류 해결
 - **[DOCS]**: README나 WIKI 등의 문서 수정
-- **[REFACTOR]**: 전면 수정
+- **[REFACTOR]**: 코드 구조 개선
 - **[STYLE]**: 주로 문법의 오류나 타입의 변경, 이름 변경시
 - **[MERGE]**: 다른 브랜치와 병합
 

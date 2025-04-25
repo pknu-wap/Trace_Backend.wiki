@@ -251,6 +251,7 @@ branch source는 develop
 기본적인 작업 흐름을 간단히 설명드릴게요.
 
 1. **작업 시작하기**
+
 ```
 User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test
 $ git clone https://github.com/pknu-wap/Trace_Backend.git
@@ -284,10 +285,9 @@ Switched to a new branch 'feature/jiseob/#21'
 branch 'feature/jiseob/#21' set up to track 'origin/feature/jiseob/#21'.
 
 User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test/Trace_Backend (feature/jiseob/#21)
-
 ```
 
-    - 브랜치 이름에 대한 컨벤션은 다음을 확인해주세요 : [4. Branch Convention](#4-branch-convention)
+- 브랜치 이름에 대한 컨벤션은 다음을 확인해주세요 : [4. Branch Convention](#4-branch-convention)
 
 2. **코드 작성 및 변경**
    - 이제 원하는 만큼 코드를 작성하고 변경합니다.

@@ -251,22 +251,42 @@ branch source는 develop
 기본적인 작업 흐름을 간단히 설명드릴게요.
 
 1. **작업 시작하기**
-   ```bash
-   # 로컬 저장소에 develop 브랜치 만들기
-   git branch develop 
+```
+User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test
+$ git clone https://github.com/pknu-wap/Trace_Backend.git
+Cloning into 'Trace_Backend'...
+remote: Enumerating objects: 508, done.
+remote: Counting objects: 100% (284/284), done.
+remote: Compressing objects: 100% (151/151), done.
+remote: Total 508 (delta 102), reused 226 (delta 65), pack-reused 224 (from 1)
+Receiving objects: 100% (508/508), 110.52 KiB | 18.42 MiB/s, done.
+Resolving deltas: 100% (171/171), done.
 
-   # 현재 브랜치 devlop으로 바꾸기 
-   git checkout develop
+User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test
+$ cd Trace_Backend
 
-   # 위에 두 가지 명령어는 다음 명령어와 같습니다.
-   git checkout -b develop
+User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test/Trace_Backend (main)
+$ git remote update
 
-   # 원격 develop 브랜치를 현재 브랜치로 가져오기
-   git pull origin develop 
-   
-   # 새 기능 브랜치 만들기
-   git checkout -b feature/jiseob/#1
-   ```
+User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test/Trace_Backend (main)
+$ git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/develop
+  remotes/origin/feature/jiseob/#15
+  remotes/origin/feature/jiseob/#19
+  remotes/origin/feature/jiseob/#21
+  remotes/origin/main
+
+User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test/Trace_Backend (main)
+$ git checkout -t origin/feature/jiseob/#21
+Switched to a new branch 'feature/jiseob/#21'
+branch 'feature/jiseob/#21' set up to track 'origin/feature/jiseob/#21'.
+
+User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test/Trace_Backend (feature/jiseob/#21)
+
+```
+
     - 브랜치 이름에 대한 컨벤션은 다음을 확인해주세요 : [4. Branch Convention](#4-branch-convention)
 
 2. **코드 작성 및 변경**

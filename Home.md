@@ -314,7 +314,7 @@ User@DESKTOP-TG1RENQ MINGW64 ~/Desktop/test/Trace_Backend (feature/jiseob/#21)
 
 6. **원격 저장소에 푸시(Push)**
    ```bash
-   git push origin feature/jiseob/#1
+   git push origin feature/jiseob/#21
    ```
    - 이렇게 하면 GitHub의 원격 저장소에 내 변경사항이 업로드됩니다.
 
